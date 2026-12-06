@@ -17,9 +17,11 @@ export interface NavItem {
 }
 
 export interface SharedData {
+    [key: string]: unknown;
     name: string;
-    quote: { message: string; author: string };
     auth: Auth;
+    counts?: Record<string, number>;
+    flash?: { success?: string | null };
     ziggy: {
         location: string;
         url: string;
@@ -33,6 +35,10 @@ export interface User {
     id: number;
     name: string;
     email: string;
+    role: 'founder' | 'employee' | 'client';
+    job_roles: string[] | null;
+    client_id: number | null;
+    client_name?: string | null;
     avatar?: string;
     email_verified_at: string | null;
     created_at: string;

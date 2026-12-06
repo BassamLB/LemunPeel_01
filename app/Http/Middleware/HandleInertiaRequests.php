@@ -2,7 +2,6 @@
 
 namespace App\Http\Middleware;
 
-use Illuminate\Foundation\Inspiring;
 use Illuminate\Http\Request;
 use Inertia\Middleware;
 
@@ -36,14 +35,26 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
-        [$message, $author] = str(Inspiring::quotes()->random())->explode('-');
+        $user = $request->user();
 
         return array_merge(parent::share($request), [
             ...parent::share($request),
             'name' => config('app.name'),
-            'quote' => ['message' => trim($message), 'author' => trim($author)],
             'auth' => [
-                'user' => $request->user(),
+                'user' => $user ? [
+                    ...$user->only('id', 'name', 'email', 'role', 'job_roles', 'client_id', 'email_verified_at', 'created_at', 'updated_at'),
+                    'client_name' => $user->client?->name,
+                ] : null,
+            ],
+            'counts' => fn () => $user?->isFounder() ? [
+                'reviews' => \App\Models\Shoot::where('status', 'logged')->count() + \App\Models\Asset::where('status', 'internal_review')->count(),
+                'requests' => \App\Models\ClientRequest::where('classification', 'new')->count(),
+                'leads' => \App\Models\Inquiry::where('status', 'new')->count(),
+            ] : ($user?->isClient() ? [
+                'approvals' => \App\Models\Asset::where('client_id', $user->client_id)->where('visibility', 'client')->where('status', 'awaiting_client')->count(),
+            ] : []),
+            'flash' => [
+                'success' => fn () => $request->session()->get('success'),
             ],
         ]);
     }

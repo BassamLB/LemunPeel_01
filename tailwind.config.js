@@ -13,6 +13,7 @@ export default {
         extend: {
             fontFamily: {
                 sans: ['Instrument Sans', ...defaultTheme.fontFamily.sans],
+                display: ['Fraunces', 'Georgia', ...defaultTheme.fontFamily.serif],
             },
             borderRadius: {
                 lg: 'var(--radius)',
@@ -20,6 +21,19 @@ export default {
                 sm: 'calc(var(--radius) - 4px)',
             },
             colors: {
+                lemon: {
+                    50: '#fffde8',
+                    100: '#fff9c2',
+                    200: '#fff089',
+                    300: '#ffe245',
+                    400: '#f7d51d',
+                    500: '#e6bb09',
+                    600: '#c79105',
+                    700: '#9f6808',
+                    800: '#83510f',
+                    900: '#6f4213',
+                },
+                ink: '#17150f',
                 background: 'hsl(var(--background))',
                 foreground: 'hsl(var(--foreground))',
                 card: {
