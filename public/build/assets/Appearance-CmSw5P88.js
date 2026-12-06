@@ -1,0 +1,11 @@
+import{d as u,D as b,a as i,o as a,F as f,k as g,q as p,e as n,h as d,j as x,t as y,u as r,w as m,b as e,m as v}from"./app-BVEZmYdf.js";import{S as w,_ as A}from"./AppLayout.vue_vue_type_script_setup_true_lang-CUNYbJQd.js";import{c as _}from"./createLucideIcon-Dxa5y6Jn.js";import{_ as I,a as C}from"./Layout.vue_vue_type_script_setup_true_lang-Bb1fE574.js";import"./Button.vue_vue_type_script_setup_true_lang-TzIpfQWY.js";import"./index-DKaQ0rtD.js";import"./x-DSjp2k2I.js";/**
+ * @license lucide-vue-next v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const $=_("MonitorIcon",[["rect",{width:"20",height:"14",x:"2",y:"3",rx:"2",key:"48i651"}],["line",{x1:"8",x2:"16",y1:"21",y2:"21",key:"1svkeh"}],["line",{x1:"12",x2:"12",y1:"17",y2:"21",key:"vw1qmm"}]]);/**
+ * @license lucide-vue-next v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const M=_("MoonIcon",[["path",{d:"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z",key:"a7tn18"}]]),B=["onClick"],D={class:"ml-1.5 text-sm"},S=u({__name:"AppearanceTabs",props:{class:{default:""}},setup(o){const{appearance:t,updateAppearance:c}=b(),l=[{value:"light",Icon:w,label:"Light"},{value:"dark",Icon:M,label:"Dark"},{value:"system",Icon:$,label:"System"}];return(q,F)=>(a(),i("div",{class:p(["inline-flex gap-1 rounded-lg bg-neutral-100 p-1 dark:bg-neutral-800",o.class])},[(a(),i(f,null,g(l,({value:s,Icon:h,label:k})=>n("button",{key:s,onClick:N=>r(c)(s),class:p(["flex items-center rounded-md px-3.5 py-1.5 transition-colors",r(t)===s?"bg-white shadow-sm dark:bg-neutral-700 dark:text-neutral-100":"text-neutral-500 hover:bg-neutral-200/60 hover:text-black dark:text-neutral-400 dark:hover:bg-neutral-700/60"])},[(a(),d(x(h),{class:"-ml-1 h-4 w-4"})),n("span",D,y(k),1)],10,B)),64))],2))}}),L={class:"space-y-6"},G=u({__name:"Appearance",setup(o){const t=[{title:"Appearance settings",href:"/settings/appearance"}];return(c,l)=>(a(),d(A,{breadcrumbs:t},{default:m(()=>[e(r(v),{title:"Appearance settings"}),e(I,null,{default:m(()=>[n("div",L,[e(C,{title:"Appearance settings",description:"Update your account's appearance settings"}),e(S)])]),_:1})]),_:1}))}});export{G as default};

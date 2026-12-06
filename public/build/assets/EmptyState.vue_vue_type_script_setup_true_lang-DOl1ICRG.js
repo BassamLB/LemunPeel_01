@@ -1,0 +1,1 @@
+import{d as t,a as o,o as r,t as s}from"./app-BVEZmYdf.js";const n={class:"rounded-lg border border-dashed p-6 text-center text-sm text-muted-foreground"},c=t({__name:"EmptyState",props:{text:{}},setup(a){return(e,d)=>(r(),o("div",n,s(e.text),1))}});export{c as _};

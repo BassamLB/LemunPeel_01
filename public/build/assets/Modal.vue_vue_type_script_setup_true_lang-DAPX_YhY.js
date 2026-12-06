@@ -1,0 +1,6 @@
+import{c as f}from"./createLucideIcon-Dxa5y6Jn.js";import{_ as u,a as c,b as _,c as y,d as h}from"./DialogTitle.vue_vue_type_script_setup_true_lang-DaKjQscI.js";import{d as w,U as M,V as $,h as l,o as i,w as a,b as o,u as s,q as k,B as v,f as x,i as d,t as r}from"./app-BVEZmYdf.js";/**
+ * @license lucide-vue-next v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const g=f("PlusIcon",[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"M12 5v14",key:"s699le"}]]),N=w({__name:"Modal",props:M({title:{},description:{},wide:{type:Boolean}},{open:{type:Boolean,default:!1},openModifiers:{}}),emits:["update:open"],setup(p){const t=$(p,"open");return(e,n)=>(i(),l(s(h),{open:t.value,"onUpdate:open":n[0]||(n[0]=m=>t.value=m)},{default:a(()=>[o(s(u),{class:k(["max-h-[92vh] overflow-y-auto",e.wide?"sm:max-w-3xl":"sm:max-w-lg"])},{default:a(()=>[o(s(c),null,{default:a(()=>[o(s(_),{class:"font-display text-xl"},{default:a(()=>[d(r(e.title),1)]),_:1}),e.description?(i(),l(s(y),{key:0},{default:a(()=>[d(r(e.description),1)]),_:1})):x("",!0)]),_:1}),v(e.$slots,"default")]),_:3},8,["class"])]),_:3},8,["open"]))}});export{g as P,N as _};
